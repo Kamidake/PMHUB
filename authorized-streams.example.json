@@ -1,0 +1,8 @@
+{
+  "pmh:example-title-slug": [
+    {
+      "title": "Official / licensed playback",
+      "url": "https://media.example.org/path/to/authorized-video.m3u8"
+    }
+  ]
+}
