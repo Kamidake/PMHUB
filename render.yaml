@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pmh-stremio-addon
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PINOYMOVIESHUB_URL
+        sync: false
+      - key: PORT
+        value: 10000
+      - key: WP_REST_BASE
+        value: posts
