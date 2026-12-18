@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pinoymovieshub-stremio-addon
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PINOYMOVIESHUB_URL
+        sync: false
+      - key: ADDON_NAME
+        value: PinoyMoviesHub
+      - key: PORT
+        value: 10000
